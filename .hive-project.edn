@@ -1,0 +1,6 @@
+{:project-id "hive-cache"
+ :parent "hive"
+ :description "Caching substrate — IHiveCache protocol + ADTs, deterministic key digest, HCR config, bounded/single-flight core, atom impl, event-driven invalidation, heap-pressure governor. Shared leaf under hive-knowledge + hive-carto."
+ :language :clojure
+ :tags ["leaf" "cache" "ttl" "invalidation" "mem-guard"]
+ :carto {:source-roots ["src" "test"]}}
