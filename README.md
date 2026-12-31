@@ -1,3 +1,5 @@
+<img src="doc/art/cache-banner.png" width="100%" alt="hive-cache: a bee takes honey from a comb whose cells are filled to different levels">
+
 # hive-cache
 
 Caching substrate for the hive ecosystem: the `IHiveCache` protocol and its
